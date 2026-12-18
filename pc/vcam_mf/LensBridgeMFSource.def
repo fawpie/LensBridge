@@ -1,0 +1,8 @@
+LIBRARY LensBridgeMFSource
+EXPORTS
+    DllGetClassObject             PRIVATE
+    DllCanUnloadNow               PRIVATE
+    DllRegisterServer             PRIVATE
+    DllUnregisterServer           PRIVATE
+    LensBridge_StartVirtualCamera
+    LensBridge_StopVirtualCamera

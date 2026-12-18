@@ -1,0 +1,29 @@
+# Python & venv
+pc/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+pc/settings.json
+pc/vendor/
+
+# Native C++ & PyInstaller / Installer build outputs
+pc/vcam_mf/*.o
+pc/vcam_mf/*.dll
+build/
+dist/
+*.log
+
+# Android / Gradle build outputs & local secrets
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/release-keystore.jks
+android/*.jks
+android/*.keystore
+android/.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
